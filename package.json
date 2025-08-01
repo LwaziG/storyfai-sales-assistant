@@ -1,0 +1,27 @@
+{
+  "name": "storyfai-sales-assistant",
+  "version": "1.0.0",
+  "description": "A chatbot assistant for the StoryfAI Sales Team, built for Microsoft Teams.",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "typescript": "^4.5.4",
+    "express": "^4.17.1",
+    "axios": "^0.21.1",
+    "botbuilder": "^4.14.0",
+    "botbuilder-dialogs": "^4.14.0"
+  },
+  "devDependencies": {
+    "jest": "^27.0.6",
+    "ts-jest": "^27.0.6",
+    "ts-loader": "^9.2.6"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "license": "MIT"
+}
